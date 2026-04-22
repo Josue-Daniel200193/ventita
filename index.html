@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EL APOSTOL</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script src="script.js"></script>
+
+    <div id="container">
+        <table id="tabla1" border="1">
+            <tr>
+                <th colspan="2" >MI CARTA</th>
+            </tr>
+            <tr>
+                <th>PLATO</th>
+                <th>PRECIO</th>
+            </tr>
+
+            <tr>
+                <td>CEVICHE CLÁSICO</td>
+                <td>S/11.00</td>
+            </tr>
+
+            <tr>
+                <td>CEVICHE ESPECIAL</td>
+                <td>S/16.00</td>
+            </tr>
+
+            <tr>
+                <td>LECHE SOPITA</td>
+                <td>S/15.00</td>
+            </tr>
+
+            <tr>
+                <td>LECHE ESPECIAL</td>
+                <td>S/18.00</td>
+            </tr>
+            <tr>
+                <th>BEBIDA</th>
+                <th>PRECIO</th>
+            </tr>
+
+            <tr>
+                <td >MARACUMANGO</td>
+                <td>S/1.50</td>
+            </tr>
+        </table>    
+
+        <!-- tabla formulario de-->
+        <table id="tabla2" border="2">
+            <tr>
+                <th colspan="3">EL APÓSTOL</th>
+            </tr>
+            <tr>
+                <th colspan="2">PEDIDOS</th>
+                <th rowspan="3"><img style="table-layout: fixed; max-width: 100%;"  src="/Clase01/ProyectoVentas/img/574473144_1356495456065264_4416236382603241550_n.jpg" alt="pantalla" width="100px"></th>
+            </tr>
+
+            <tr>
+                <th><label for="">CEVICHES: </label> </th>
+                <th ><select style="width: 100%; " name="platos" id="idPlatos">
+                    <option value="" disabled selected>Ceviches</option>
+                    <option value="Ceviche Clásico">Ceviche Clásico</option>
+                    <option value="Ceviche Especial">Ceviche Especial</option>
+                    <option value="Leche Sopita">Leche Sopita</option>
+                    <option value="Leche Especial">Leche Especial</option>
+                </select> </th>
+                
+            </tr>
+
+            <tr>
+                <th><label for="">CANTIDAD: </label></th>
+                <th><select style="width: 100%;" name="cantidad" id="idCantidad">
+                    <option value="0" disabled selected>0</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="10">10</option>
+                </select>
+
+                </th>
+
+
+            </tr>
+            <tr>
+                <th><label for="">NOMBRE: </label></th>
+                <th><input  type="text" name="nombre" id="idNombre"></th>
+
+                <th>
+                    <button  onclick="realizarPedido()" style="width: 100%;" type="button">PEDIDO</button>
+                </th>
+
+            </tr>
+
+            <tr>
+                <th><label for="">WhatsApp: </label></th>
+                <th><input type="text" name="number" id="idNumber"></th>
+                <th><button onclick="borrarTodo()"; style="width: 100%;" type="button">BORRAR</button></th>
+            </tr>
+
+            <tr>
+
+                <th colspan="3" style="border: none;">
+                    <textarea id="resultado" rows="4" >
+
+                    </textarea>
+                </th>
+
+            </tr>
+            <tr >
+                <th colspan="3"><button style="width: 100%;" type="button">ENVIAR</button></th>
+            </tr>
+        
+        </table>
+    </div>
+</body>
+</html>
